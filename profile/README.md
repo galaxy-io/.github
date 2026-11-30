@@ -12,27 +12,8 @@ Visit [our website](https://www.getgalaxy.io?utm_source=github) to learn more, o
 
 ### Projects
 
-<p>
-<a href="https://github.com/galaxy-io/filament"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/galaxy-io/filament/main/.github/assets/filament-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/galaxy-io/filament/main/.github/assets/filament-light.svg">
-  <img alt="Filament" src="https://raw.githubusercontent.com/galaxy-io/filament/main/.github/assets/filament-light.svg" height="26" align="absmiddle">
-</picture></a>
-&nbsp;-&nbsp; Pluggable data replication with checkpointing, batching, and integrity events
-<br>
-<a href="https://github.com/galaxy-io/filament/releases">Releases</a> · <a href="https://filament.getgalaxy.io">Docs</a> · <a href="https://github.com/galaxy-io/filament">GitHub</a>
-</p>
-
-<p>
-<a href="https://github.com/galaxy-io/alchemy"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/galaxy-io/alchemy/main/.github/assets/alchemy-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/galaxy-io/alchemy/main/.github/assets/alchemy-light.svg">
-  <img alt="Alchemy" src="https://raw.githubusercontent.com/galaxy-io/alchemy/main/.github/assets/alchemy-light.svg" height="21" align="absmiddle">
-</picture></a>
-&nbsp;-&nbsp; Runtime for fast, isolated, strongly typed compute functions
-<br>
-<a href="https://github.com/galaxy-io/alchemy/releases">Releases</a> · <a href="https://alchemy.getgalaxy.io">Docs</a> · <a href="https://github.com/galaxy-io/alchemy">GitHub</a>
-</p>
+- [filament](https://github.com/galaxy-io/filament) - Pluggable data replication with checkpointing, batching, and integrity events
+- [alchemy](https://github.com/galaxy-io/alchemy) - Runtime for fast, isolated, strongly typed compute functions
 
 ### Developer tooling
 
