@@ -20,9 +20,12 @@ Visit [our website](https://www.getgalaxy.io?utm_source=github) to learn more, o
 </picture>
 </a>
 
-**Pluggable data replication with checkpointing, batching, and integrity events.** Filament moves data from sources to sinks using full, incremental, or change data capture replication. It keeps progress durable, verifies batches on both sides of a write, and resumes runs from their checkpoints.
+[![Release](https://img.shields.io/github/v/release/galaxy-io/filament?filter=v*)](https://github.com/galaxy-io/filament/releases)
+[![Tests](https://github.com/galaxy-io/filament/actions/workflows/test.yaml/badge.svg)](https://github.com/galaxy-io/filament/actions/workflows/test.yaml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/galaxy-io/filament/blob/main/LICENSE)
+[![Docs](https://img.shields.io/badge/Docs-filament.getgalaxy.io-blue)](https://filament.getgalaxy.io)
 
-[Repository](https://github.com/galaxy-io/filament) · [Documentation](https://filament.getgalaxy.io) · [Releases](https://github.com/galaxy-io/filament/releases)
+Pluggable data replication with checkpointing, batching, and integrity events.
 
 <br>
 
@@ -34,9 +37,12 @@ Visit [our website](https://www.getgalaxy.io?utm_source=github) to learn more, o
 </picture>
 </a>
 
-**A runtime for fast, isolated, strongly typed compute functions.** Alchemy runs each invocation in a Firecracker microVM, checks every input and output against the function's contract, and records every call. A function is an OCI image or Python, TypeScript, Go or Rust source, plus a contract.
+[![Release](https://img.shields.io/github/v/release/galaxy-io/alchemy?filter=v*)](https://github.com/galaxy-io/alchemy/releases)
+[![Tests](https://github.com/galaxy-io/alchemy/actions/workflows/test.yaml/badge.svg)](https://github.com/galaxy-io/alchemy/actions/workflows/test.yaml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/galaxy-io/alchemy/blob/main/LICENSE)
+[![Docs](https://img.shields.io/badge/Docs-alchemy.getgalaxy.io-blue)](https://alchemy.getgalaxy.io)
 
-[Repository](https://github.com/galaxy-io/alchemy) · [Documentation](https://alchemy.getgalaxy.io) · [Releases](https://github.com/galaxy-io/alchemy/releases)
+A runtime for fast, isolated, strongly typed compute functions.
 
 ### Developer tooling
 
