@@ -16,27 +16,23 @@ Visit [our website](https://www.getgalaxy.io?utm_source=github) to learn more, o
 <a href="https://github.com/galaxy-io/filament"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/galaxy-io/filament/main/.github/assets/filament-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/galaxy-io/filament/main/.github/assets/filament-light.svg">
-  <img alt="Filament" src="https://raw.githubusercontent.com/galaxy-io/filament/main/.github/assets/filament-light.svg" height="30" align="absmiddle">
+  <img alt="Filament" src="https://raw.githubusercontent.com/galaxy-io/filament/main/.github/assets/filament-light.svg" height="26" align="absmiddle">
 </picture></a>
-&nbsp;
-<a href="https://filament.getgalaxy.io"><img alt="Docs" src="https://img.shields.io/badge/docs-filament.getgalaxy.io-blue" align="absmiddle"></a>
-<a href="https://github.com/galaxy-io/filament/releases"><img alt="Release" src="https://img.shields.io/github/v/release/galaxy-io/filament?filter=v*" align="absmiddle"></a>
+&nbsp;-&nbsp; Pluggable data replication with checkpointing, batching, and integrity events
+<br>
+<a href="https://github.com/galaxy-io/filament/releases">Releases</a> · <a href="https://filament.getgalaxy.io">Docs</a> · <a href="https://github.com/galaxy-io/filament">GitHub</a>
 </p>
-
-Pluggable data replication with checkpointing, batching, and integrity events.
 
 <p>
 <a href="https://github.com/galaxy-io/alchemy"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/galaxy-io/alchemy/main/.github/assets/alchemy-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/galaxy-io/alchemy/main/.github/assets/alchemy-light.svg">
-  <img alt="Alchemy" src="https://raw.githubusercontent.com/galaxy-io/alchemy/main/.github/assets/alchemy-light.svg" height="24" align="absmiddle">
+  <img alt="Alchemy" src="https://raw.githubusercontent.com/galaxy-io/alchemy/main/.github/assets/alchemy-light.svg" height="21" align="absmiddle">
 </picture></a>
-&nbsp;
-<a href="https://alchemy.getgalaxy.io"><img alt="Docs" src="https://img.shields.io/badge/docs-alchemy.getgalaxy.io-blue" align="absmiddle"></a>
-<a href="https://github.com/galaxy-io/alchemy/releases"><img alt="Release" src="https://img.shields.io/github/v/release/galaxy-io/alchemy?filter=v*" align="absmiddle"></a>
+&nbsp;-&nbsp; Runtime for fast, isolated, strongly typed compute functions
+<br>
+<a href="https://github.com/galaxy-io/alchemy/releases">Releases</a> · <a href="https://alchemy.getgalaxy.io">Docs</a> · <a href="https://github.com/galaxy-io/alchemy">GitHub</a>
 </p>
-
-A runtime for fast, isolated, strongly typed compute functions.
 
 ### Developer tooling
 
