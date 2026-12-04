@@ -14,6 +14,7 @@ Visit [our website](https://www.getgalaxy.io?utm_source=github) to learn more, o
 
 - [filament](https://github.com/galaxy-io/filament) - Pluggable data replication with checkpointing, batching, and integrity events
 - [alchemy](https://github.com/galaxy-io/alchemy) - Runtime for fast, isolated, strongly typed compute functions
+- [latchkey](https://github.com/galaxy-io/latchkey) - Plug-and-play roles, groups and bindings for ConnectRPC services.
 
 ### Developer tooling
 
